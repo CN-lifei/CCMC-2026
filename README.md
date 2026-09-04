@@ -10,4 +10,4 @@
 
 ## Contact
 
-If you have any questions, please contact Fei Li at <lifei@shu.edu.cn>.
+If you have any questions, please contact Fei Li at <lifei@xynu.edu.cn>.
