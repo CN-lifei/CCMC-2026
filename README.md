@@ -8,6 +8,11 @@
 1. Place the image to be tested into the `img` folder.
 2. Please run `demo.m` file and view the corresponding result in the `result` folder.
 
+## Citation
+
+If you use this code, please cite the accompanying article describing the  
+CCMC method.
+
 ## Contact
 
 If you have any questions, please contact Fei Li at <lifei@xynu.edu.cn>.
