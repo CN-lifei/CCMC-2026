@@ -10,8 +10,7 @@
 
 ## Citation
 
-If you use this code, please cite the accompanying article describing the  
-CCMC method.
+If you use this code, please cite the accompanying article describing the CCMC method.
 
 ## Contact
 
